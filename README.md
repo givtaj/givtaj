@@ -10,7 +10,7 @@ I also build interactive lessons that help developers see how software works und
 ---
 
 - ⏱️ **[SleepAPI](https://github.com/givtaj/sleepapi)** — Your worker lost the reply. Would it send the request twice? Give an HTTP client slow responses, dropped connections, or two `503`s followed by a `200` to see how its timeouts and retries behave. [Replay the demo](https://sleepapi.givtaj.workers.dev/)
-- 📊 **[rusta-pitest](https://github.com/givtaj/rusta-pitest)** — Check HTTP endpoints from the command line and measure latency and throughput under concurrent load.
+- 📊 **[rusta-pitest](https://github.com/givtaj/rusta-pitest)** — Check HTTP endpoints from the command line and measure latency and throughput under concurrent load. [View sample reports](https://rusta-pitest.givtaj.workers.dev/)
 - 🚦 **[Stoplight](https://github.com/givtaj/stoplight)** — Pause an outgoing API request in a Chrome tab, inspect or edit its headers and body, then let it continue. **[Add to Chrome](https://chromewebstore.google.com/detail/stoplight/hmiegichaapkmpplleopipdbpdfafhpk)**
 - 🔬 **[ebpf-tracker](https://github.com/givtaj/ebpf-tracker)** — Capture Linux system calls from a Rust service running in Docker, then replay the trace to inspect file opens and connection attempts.
 
