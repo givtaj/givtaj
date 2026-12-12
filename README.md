@@ -17,28 +17,28 @@ You click **Save**. The app says it worked. How would you prove it?
 **[Take the 3D tour →](https://givtaj.github.io/#request)** · [Case&nbsp;studies](https://givtaj.github.io/#projects)
 
 <a href="https://givtaj.github.io/projects/stoplight/"><img align="left" src="assets/components/stoplight.png" width="48" height="48" alt="Stoplight case study"></a>
-**[Stoplight](https://github.com/givtaj/stoplight)** · [Edit JSON](https://stoplight.givtaj.workers.dev/#demo)<br>
-Change a note’s title before Chrome sends it to the API.
+**Stoplight** · Change a note’s title before Chrome sends it to the API.<br>
+[Website](https://stoplight.givtaj.workers.dev/) · [Case&nbsp;study](https://givtaj.github.io/projects/stoplight/) · [Edit&nbsp;JSON](https://stoplight.givtaj.workers.dev/#demo)&nbsp;·&nbsp;[Source](https://github.com/givtaj/stoplight)
 
 <a href="https://givtaj.github.io/projects/rusta-pitest/"><img align="left" src="assets/components/rusta-pitest.png" width="48" height="48" alt="rusta-pitest case study"></a>
-**[rusta-pitest](https://github.com/givtaj/rusta-pitest)** · [See report](https://rusta-pitest.givtaj.workers.dev/#report)<br>
-Spot the wrong account behind a valid HTTP 200 response.
+**rusta-pitest** · Catch a wrong account in an HTTP 200 response.<br>
+[Website](https://rusta-pitest.givtaj.workers.dev/) · [Case&nbsp;study](https://givtaj.github.io/projects/rusta-pitest/) · [See&nbsp;report](https://rusta-pitest.givtaj.workers.dev/#report)&nbsp;·&nbsp;[Source](https://github.com/givtaj/rusta-pitest)
 
 <a href="https://givtaj.github.io/projects/seeruntime/"><img align="left" src="assets/components/seeruntime.png" width="48" height="48" alt="SeeRunTime case study"></a>
-**[SeeRunTime](https://seeruntime.com/)** · [Try Tokio](https://seeruntime.com/#v=1&model=tokio&scenario=stealing&event=steal)<br>
-Watch an idle Tokio worker steal two queued tasks.
+**SeeRunTime** · Watch an idle Tokio worker steal two queued tasks.<br>
+[Website](https://seeruntime.com/) · [Case&nbsp;study](https://givtaj.github.io/projects/seeruntime/) · [Try&nbsp;Tokio](https://seeruntime.com/#v=1&model=tokio&scenario=stealing&event=steal)
 
 <a href="https://givtaj.github.io/projects/ebpf-tracker/"><img align="left" src="assets/components/ebpf-tracker.png" width="48" height="48" alt="ebpf-tracker case study"></a>
-**[ebpf-tracker](https://github.com/givtaj/ebpf-tracker)** · [View trace](https://ebpf-tracker.givtaj.workers.dev/#explorer)<br>
-Find the file a Rust service couldn’t open on Linux.
+**ebpf-tracker** · Find the file a Rust service couldn’t open on Linux.<br>
+[Website](https://ebpf-tracker.givtaj.workers.dev/) · [Case&nbsp;study](https://givtaj.github.io/projects/ebpf-tracker/) · [View&nbsp;trace](https://ebpf-tracker.givtaj.workers.dev/#explorer)&nbsp;·&nbsp;[Source](https://github.com/givtaj/ebpf-tracker)
 
 <a href="https://givtaj.github.io/projects/sleepapi/"><img align="left" src="assets/components/sleepapi.png" width="48" height="48" alt="SleepAPI case study"></a>
-**[SleepAPI](https://github.com/givtaj/sleepapi)** · [Retry demo](https://sleepapi.givtaj.workers.dev/#demo)<br>
-The email was accepted. The reply never came. Retry?
+**SleepAPI** · Email accepted, reply lost. Is it safe to retry?<br>
+[Website](https://sleepapi.givtaj.workers.dev/) · [Case&nbsp;study](https://givtaj.github.io/projects/sleepapi/) · [Retry&nbsp;demo](https://sleepapi.givtaj.workers.dev/#demo)&nbsp;·&nbsp;[Source](https://github.com/givtaj/sleepapi)
 
 <a href="https://givtaj.github.io/projects/daedlo/"><img align="left" src="assets/components/daedlo.png" width="48" height="48" alt="Daedlo case study"></a>
-**[Daedlo](https://github.com/givtaj/daedlo)** · [Replay a save](https://daedlo.com/demo.html#roots-recording)<br>
-Verify a save with a page reload and a separate API read.
+**Daedlo** · Verify a save with a page reload and a separate API read.<br>
+[Website](https://daedlo.com/) · [Case&nbsp;study](https://givtaj.github.io/projects/daedlo/) · [Replay](https://daedlo.com/demo.html#roots-recording)&nbsp;·&nbsp;[Source](https://github.com/givtaj/daedlo)
 
 ---
 
