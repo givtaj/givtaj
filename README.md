@@ -28,17 +28,17 @@ You click **Save**. The app says it worked. How would you prove it?
 **SeeRunTime** · Watch an idle Tokio worker steal two queued tasks.<br>
 [Website](https://seeruntime.com/) · [Case&nbsp;study](https://givtaj.github.io/projects/seeruntime/) · [Try&nbsp;Tokio](https://seeruntime.com/#v=1&model=tokio&scenario=stealing&event=steal)
 
-<a href="https://givtaj.github.io/projects/ebpf-tracker/"><img align="left" src="assets/components/ebpf-tracker.png" width="48" height="48" alt="ebpf-tracker case study"></a>
-**ebpf-tracker** · Find the file a Rust service couldn’t open on Linux.<br>
-[Website](https://ebpf-tracker.givtaj.workers.dev/) · [Case&nbsp;study](https://givtaj.github.io/projects/ebpf-tracker/) · [View&nbsp;trace](https://ebpf-tracker.givtaj.workers.dev/#explorer)&nbsp;·&nbsp;[Source](https://github.com/givtaj/ebpf-tracker)
+<a href="https://givtaj.github.io/projects/ebpf-tracker/"><img align="left" src="assets/components/ebpf-tracker.png" width="48" height="48" alt="eBPF Tracker case study"></a>
+**eBPF Tracker** · Trace a Node.js retry to two 179-byte writes, 6 ms apart.<br>
+[Website](https://ebpf-tracker.givtaj.workers.dev/) · [Case&nbsp;study](https://givtaj.github.io/projects/ebpf-tracker/) · [Replay&nbsp;trace](https://givtaj.github.io/#scene/ebpf-tracker/demo)&nbsp;·&nbsp;[Source](https://github.com/givtaj/ebpf-tracker)
 
 <a href="https://givtaj.github.io/projects/sleepapi/"><img align="left" src="assets/components/sleepapi.png" width="48" height="48" alt="SleepAPI case study"></a>
 **SleepAPI** · Email accepted, reply lost. Is it safe to retry?<br>
 [Website](https://sleepapi.givtaj.workers.dev/) · [Case&nbsp;study](https://givtaj.github.io/projects/sleepapi/) · [Retry&nbsp;demo](https://sleepapi.givtaj.workers.dev/#demo)&nbsp;·&nbsp;[Source](https://github.com/givtaj/sleepapi)
 
 <a href="https://givtaj.github.io/projects/daedlo/"><img align="left" src="assets/components/daedlo.png" width="48" height="48" alt="Daedlo case study"></a>
-**Daedlo** · Verify a save with a page reload and a separate API read.<br>
-[Website](https://daedlo.com/) · [Case&nbsp;study](https://givtaj.github.io/projects/daedlo/) · [Replay](https://daedlo.com/demo.html#roots-recording)&nbsp;·&nbsp;[Source](https://github.com/givtaj/daedlo)
+**Daedlo** · Retry a Roots check-in after a lost reply. Did it save twice?<br>
+[Website](https://daedlo.com/) · [Case&nbsp;study](https://givtaj.github.io/projects/daedlo/) · [Replay&nbsp;check-in](https://daedlo.com/checkin)&nbsp;·&nbsp;[Source](https://github.com/givtaj/daedlo)
 
 ---
 
