@@ -46,7 +46,7 @@ You click **Save**. The app says it worked. How would you prove it?
 
 **[Barcelona City Lab](https://github.com/givtaj/barcelona-city-lab)** · [Compare five canopy sites](https://givtaj.github.io/barcelona-city-lab/) on a heatmap of summer sun and shade.
 
-**[Strafe Lab](https://github.com/givtaj/strafe-lab)** · [Add 200 ms of lag](https://givtaj.github.io/strafe-lab/prediction.html) and see why your character still moves instantly.
+**Strafe Lab** · [**Play online**](https://givtaj.github.io/strafe-lab/play.html) with a friend · [Prediction demo](https://givtaj.github.io/strafe-lab/prediction.html) · [Source](https://github.com/givtaj/strafe-lab)
 
 **[Harbor Blackout](https://github.com/givtaj/harbor-blackout)** · [Get the ferry moving](https://givtaj.github.io/harbor-blackout/) before the saboteur sinks it.
 
