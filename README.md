@@ -40,6 +40,16 @@ You click **Save**. The app says it worked. How would you prove it?
 **Daedlo** · Retry a Roots check-in after a lost reply. Did it save twice?<br>
 [Website](https://daedlo.com/) · [Case&nbsp;study](https://givtaj.github.io/projects/daedlo/) · [Replay&nbsp;check-in](https://daedlo.com/checkin)&nbsp;·&nbsp;[Source](https://github.com/givtaj/daedlo)
 
+## Beyond the request
+
+**[Next Read](https://github.com/givtaj/next-read)** · [Watch the double crossover](https://givtaj.github.io/next-read/?mode=3x3&view=moves&chapter=double), then try it yourself.
+
+**[Barcelona City Lab](https://github.com/givtaj/barcelona-city-lab)** · [Compare five canopy sites](https://givtaj.github.io/barcelona-city-lab/) on a heatmap of summer sun and shade.
+
+**[Strafe Lab](https://github.com/givtaj/strafe-lab)** · [Add 200 ms of lag](https://givtaj.github.io/strafe-lab/prediction.html) and see why your character still moves instantly.
+
+**[Harbor Blackout](https://github.com/givtaj/harbor-blackout)** · [Get the ferry moving](https://givtaj.github.io/harbor-blackout/) before the saboteur sinks it.
+
 ---
 
 <a href="https://givtaj.github.io/#about"><img src="assets/technologies.svg" width="370" alt="Explore Rust, TypeScript, Node.js, Docker, PostgreSQL, Kubernetes, MongoDB, GraphQL, Redis and RabbitMQ in my projects"></a>
