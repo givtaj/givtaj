@@ -44,7 +44,16 @@ You click **Save**. The app says it worked. How would you prove it?
 
 **[Next Read](https://github.com/givtaj/next-read)** · [**Play 1×1**](https://givtaj.github.io/next-read/?mode=1x1) against a bot · [**Play 21**](https://givtaj.github.io/next-read/?mode=21) against two bots · [Play 3×3](https://givtaj.github.io/next-read/) · [Watch the double crossover](https://givtaj.github.io/next-read/?mode=3x3&view=moves&chapter=double)
 
-**[Barcelona City Lab](https://github.com/givtaj/barcelona-city-lab)** · [Compare five canopy sites](https://givtaj.github.io/barcelona-city-lab/) on a heatmap of summer sun and shade.
+**[Barcelona City Lab](https://github.com/givtaj/barcelona-city-lab)** · [Compare five canopy sites](https://givtaj.github.io/barcelona-city-lab/?view=heatmap) on the shade heatmap · [Midday foot traffic](https://givtaj.github.io/barcelona-city-lab/?view=pedestrians) · [Passeig de Gràcia in 3D](https://givtaj.github.io/barcelona-city-lab/?view=passeig-de-gracia) · [Waterfront](https://givtaj.github.io/barcelona-city-lab/)
+
+<p align="center">
+  <a href="https://givtaj.github.io/barcelona-city-lab/?view=heatmap"><img src="assets/city-lab/heatmap.webp" width="23%" alt="Open the all-day bench heatmap with Platja de la Barceloneta selected"></a>
+  <a href="https://givtaj.github.io/barcelona-city-lab/?view=pedestrians"><img src="assets/city-lab/pedestrians.webp" width="23%" alt="Open the midday heatmap of sunlight and foot traffic"></a>
+  <a href="https://givtaj.github.io/barcelona-city-lab/?view=passeig-de-gracia"><img src="assets/city-lab/passeig-de-gracia.webp" width="23%" alt="Preview the proposed canopy on Passeig de Gràcia at 14:29"></a>
+  <a href="https://givtaj.github.io/barcelona-city-lab/"><img src="assets/city-lab/waterfront.webp" width="23%" alt="Open the 3D waterfront at La Barceloneta"></a>
+  <br>
+  <sub><a href="https://openfreemap.org/">OpenFreeMap</a> · <a href="https://openmaptiles.org/">© OpenMapTiles</a> · <a href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors</a> (<a href="https://opendatacommons.org/licenses/odbl/1-0/">ODbL</a>) · Ajuntament de Barcelona, Open Data BCN and ICGC (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>) · Adapted by <a href="https://github.com/givtaj/barcelona-city-lab/blob/main/NOTICE.md">Barcelona City Lab</a>.</sub>
+</p>
 
 **Strafe Lab** · [**Play online**](https://givtaj.github.io/strafe-lab/play.html) with a friend · [Prediction demo](https://givtaj.github.io/strafe-lab/prediction.html) · [Source](https://github.com/givtaj/strafe-lab)
 
