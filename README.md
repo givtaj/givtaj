@@ -42,13 +42,15 @@ You click **Save**. The app says it worked. How would you prove it?
 
 ## Beyond the request
 
-**[Next Read](https://github.com/givtaj/next-read)** · [Watch the double crossover](https://givtaj.github.io/next-read/?mode=3x3&view=moves&chapter=double), then try it yourself.
+**[Next Read](https://github.com/givtaj/next-read)** · [**Play 1×1**](https://givtaj.github.io/next-read/?mode=1x1) against a bot · [**Play 21**](https://givtaj.github.io/next-read/?mode=21) against two bots · [Play 3×3](https://givtaj.github.io/next-read/) · [Watch the double crossover](https://givtaj.github.io/next-read/?mode=3x3&view=moves&chapter=double)
 
 **[Barcelona City Lab](https://github.com/givtaj/barcelona-city-lab)** · [Compare five canopy sites](https://givtaj.github.io/barcelona-city-lab/) on a heatmap of summer sun and shade.
 
 **Strafe Lab** · [**Play online**](https://givtaj.github.io/strafe-lab/play.html) with a friend · [Prediction demo](https://givtaj.github.io/strafe-lab/prediction.html) · [Source](https://github.com/givtaj/strafe-lab)
 
 **[Harbor Blackout](https://github.com/givtaj/harbor-blackout)** · [Get the ferry moving](https://givtaj.github.io/harbor-blackout/) before the saboteur sinks it.
+
+**[Pi Menu Monitor](https://github.com/givtaj/pi-menu-monitor)** · Check Raspberry Pi health and CI activity from the macOS menu bar with a native Swift app.
 
 ---
 
