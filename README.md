@@ -55,7 +55,7 @@ You click **Save**. The app says it worked. How would you prove it?
   <sub><a href="https://openfreemap.org/">OpenFreeMap</a> · <a href="https://openmaptiles.org/">© OpenMapTiles</a> · <a href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors</a> (<a href="https://opendatacommons.org/licenses/odbl/1-0/">ODbL</a>) · Ajuntament de Barcelona, Open Data BCN and ICGC (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>) · Adapted by <a href="https://github.com/givtaj/barcelona-city-lab/blob/main/NOTICE.md">Barcelona City Lab</a>.</sub>
 </p>
 
-**Strafe Lab** · [**Play online**](https://givtaj.github.io/strafe-lab/play.html) with a friend · [Prediction demo](https://givtaj.github.io/strafe-lab/prediction.html) · [Source](https://github.com/givtaj/strafe-lab)
+**Strafe Lab** · [**Play online**](https://givtaj.github.io/strafe-lab/play.html) with a friend · [**Play ioquake3 online**](https://strafe-ioquake3.givtaj.workers.dev/) · [Prediction demo](https://givtaj.github.io/strafe-lab/prediction.html) · [Source](https://github.com/givtaj/strafe-lab)
 
 **[Harbor Blackout](https://github.com/givtaj/harbor-blackout)** · [Get the ferry moving](https://givtaj.github.io/harbor-blackout/) before the saboteur sinks it.
 
