@@ -57,6 +57,10 @@ You click **Save**. The app says it worked. How would you prove it?
 
 **Strafe Lab** · [**Play online**](https://givtaj.github.io/strafe-lab/play.html) with a friend · [**Play ioquake3 online**](https://strafe-ioquake3.givtaj.workers.dev/) · [Prediction demo](https://givtaj.github.io/strafe-lab/prediction.html) · [Source](https://github.com/givtaj/strafe-lab)
 
+<p align="center">
+  <a href="https://strafe-ioquake3.givtaj.workers.dev/"><img src="assets/ioquake3.webp" width="384" alt="Play ioquake3 online in Trial by Error, shown here during a match with bots"></a>
+</p>
+
 **[Harbor Blackout](https://github.com/givtaj/harbor-blackout)** · [Get the ferry moving](https://givtaj.github.io/harbor-blackout/) before the saboteur sinks it.
 
 **[Pi Menu Monitor](https://github.com/givtaj/pi-menu-monitor)** · Check Raspberry Pi health and CI activity from the macOS menu bar with a native Swift app.
