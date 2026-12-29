@@ -44,6 +44,11 @@ You click **Save**. The app says it worked. How would you prove it?
 
 **[Next Read](https://github.com/givtaj/next-read)** · [**Play 1×1**](https://givtaj.github.io/next-read/?mode=1x1) against a bot · [**Play 21**](https://givtaj.github.io/next-read/?mode=21) against two bots · [Play 3×3](https://givtaj.github.io/next-read/) · [Watch the double crossover](https://givtaj.github.io/next-read/?mode=3x3&view=moves&chapter=double)
 
+<p align="center">
+  <a href="https://givtaj.github.io/next-read/?mode=1x1"><img src="assets/next-read-1x1.webp" width="47%" alt="Play 1×1 against Wynn. Cole guards Wynn at Sunset Park."></a>
+  <a href="https://givtaj.github.io/next-read/?mode=21"><img src="assets/next-read-21.webp" width="47%" alt="Play 21 against Wynn and Bell. Cole shoots a free throw."></a>
+</p>
+
 **[Barcelona City Lab](https://github.com/givtaj/barcelona-city-lab)** · [Compare five canopy sites](https://givtaj.github.io/barcelona-city-lab/?view=heatmap) on the shade heatmap · [Midday foot traffic](https://givtaj.github.io/barcelona-city-lab/?view=pedestrians) · [Passeig de Gràcia in 3D](https://givtaj.github.io/barcelona-city-lab/?view=passeig-de-gracia) · [Waterfront](https://givtaj.github.io/barcelona-city-lab/)
 
 <p align="center">
